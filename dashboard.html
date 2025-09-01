@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - FoodLink</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    function claimItem(item){
+      alert("✅ You have successfully claimed " + item);
+    }
+  </script>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>FoodLink</h2>
+    <a href="dashboard.html">Home</a>
+    <a href="donate.html">Donate Food</a>
+    <a href="contact.html">Contact</a>
+    <a href="index.html">Logout</a>
+  </div>
+  <div class="content">
+    <h1>Available Food Items</h1>
+    <div class="grid">
+      <div class="card">
+        <img src="https://cdn.businessday.ng/2019/04/Nigerian-local-food.jpg" alt="FOOD">
+        <h3>Food 1</h3>
+        <button onclick="claimItem('Rice')" class="btn">Claim</button>
+      </div>
+      <div class="card">
+        <img src="https://fastlagos.com/wp-content/uploads/2020/05/local-food.jpg" alt="FOOD">
+        <h3>Food 2</h3>
+        <button onclick="claimItem('Bread')" class="btn">Claim</button>
+      </div>
+      <div class="card">
+        <img src="https://i.etsystatic.com/36912555/r/il/d00272/5913277465/il_fullxfull.5913277465_7ifj.jpg" alt="FOOD">
+        <h3>Food 3</h3>
+        <button onclick="claimItem('Drinks')" class="btn">Claim</button>
+      </div>
+      <div class="card">
+        <img src="https://cdn.businessday.ng/2019/06/Smuggled-rice.jpg" alt="FOOD">
+        <h3>Food 4</h3>
+        <button onclick="claimItem('Soup Pack')" class="btn">Claim</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

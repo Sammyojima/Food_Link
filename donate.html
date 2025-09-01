@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate - FoodLink</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script src="js/paystack.js"></script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Donate Food or Funds</h2>
+    <form onsubmit="payWithPaystack(event)">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="number" id="amount" placeholder="Amount (NGN)" required>
+      <button type="submit" class="btn">Donate Now</button>
+    </form>
+  </div>
+</body>
+</html>
